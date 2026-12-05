@@ -1,0 +1,21 @@
+# generated — rebuild with the scripts, never commit
+__pycache__/
+*.pyc
+yolo_dataset/
+runs/
+*.log
+yolov8n.pt
+*.cache
+
+# model files ship as release assets, never commit them
+*.onnx
+
+# outputs written next to the source
+/onnx_check.png
+/prediction.png
+
+# editors / os
+.venv/
+.vscode/
+.idea/
+.DS_Store
