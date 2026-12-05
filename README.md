@@ -3,6 +3,7 @@
 ![python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![onnx](https://img.shields.io/badge/ONNX-ready-231F1F?logo=onnx&logoColor=white)
 ![accuracy](https://img.shields.io/badge/accuracy-0.15px%20held--out-brightgreen)
+![license](https://img.shields.io/badge/license-AGPL--3.0-blue)
 
 LETAIM is a target-detection model developed for
 [3daimtrainer.com](https://www.3daimtrainer.com/). The trained model ships
@@ -19,11 +20,13 @@ required.
 
 - [Setup](#setup)
 - [Quickstart](#quickstart)
+- [Compatibility](#compatibility)
 - [Training data](#training-data)
 - [The model](#the-model)
 - [Accuracy](#accuracy)
 - [Training](#training)
 - [Disclaimer](#disclaimer)
+- [License](#license)
 
 ## Setup
 
@@ -73,6 +76,13 @@ rest of `requirements.txt` is for training (`torch`, `onnx`,
 python inference.py                                    # detect in all images
 python inference.py --image images/shot_01.png --save out.png
 ```
+
+## Compatibility
+
+The exported model has been tested with a custom aimbot and with
+[sunone_aimbot_2](https://github.com/SunOner/sunone_aimbot_2), the C++
+sunone aimbot. Any tool that reads a standard single-class YOLOv8 output
+of shape `(1, 5, 8400)` will load it the same way.
 
 ## Training data
 
@@ -158,3 +168,10 @@ and your own software.
   not detect people or objects in other games.
 - This project is not affiliated with, endorsed by, or sponsored by any
   game publisher.
+
+## License
+
+This project is released under the
+[GNU Affero General Public License v3.0](LICENSE). The model was trained
+with Ultralytics YOLOv8, which carries the same license, and the exported
+ONNX file is tagged AGPL-3.0 in its metadata.
