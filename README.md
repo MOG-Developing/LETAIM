@@ -84,6 +84,8 @@ The exported model has been tested with a custom aimbot and with
 sunone aimbot. Any tool that reads a standard single-class YOLOv8 output
 of shape `(1, 5, 8400)` will load it the same way.
 
+<img src="assets/demo.gif" alt="demo: aimbot tracking the orange-dot targets in 3daimtrainer" width="400">
+
 ## Training data
 
 The folder `images/` contains 24 screenshots of an orange-dot target
