@@ -1,0 +1,9 @@
+# inference (inference.py, verify.py)
+numpy
+opencv-python
+onnxruntime
+
+# training + export
+torch
+onnx
+ultralytics
